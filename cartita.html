@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Una carta para vos</title>
+  <style>
+    body {
+      background-color: #fce4ec;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: 'Courier New', monospace;
+    }
+
+    .envelope {
+      width: 200px;
+      height: 150px;
+      background: #fff;
+      position: relative;
+      border: 2px solid #ff4081;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .envelope:hover {
+      transform: scale(1.05);
+    }
+
+    .flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 200px;
+      height: 75px;
+      background: #ff4081;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+    }
+
+    .message {
+      position: absolute;
+      bottom: 10px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      color: #333;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <a href="https://youtu.be/l6YMckfwf2I?si=gPjA5gqpKEWiinVg" target="_blank">
+    <div class="envelope">
+      <div class="flap"></div>
+      <div class="message">Presioná para abrir esta carta 💌</div>
+    </div>
+  </a>
+</body>
+</html>
